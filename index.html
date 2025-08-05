@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfRank</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ProfRank</h1>
+        <nav>
+            <a href="#professors">Professors</a>
+            <a href="#add-review">Add Review</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="professors">
+            <h2>Professors</h2>
+            <div id="professor-list" class="professor-grid"></div>
+        </section>
+
+        <section id="add-review">
+            <h2>Rate a Professor</h2>
+            <form id="review-form">
+                <div>
+                    <label for="professor-name">Professor Name</label>
+                    <input type="text" id="professor-name" required>
+                </div>
+                <div class="horizontal-group">
+                    <label for="rating">Rating</label>
+                    <div class="star-rating">
+                        <span class="star" data-value="1">&#9733;</span>
+                        <span class="star" data-value="2">&#9733;</span>
+                        <span class="star" data-value="3">&#9733;</span>
+                        <span class="star" data-value="4">&#9733;</span>
+                        <span class="star" data-value="5">&#9733;</span>
+                        <input type="hidden" id="rating" name="rating" required>
+                    </div>
+                </div>
+                <div class="horizontal-group">
+                    <label for="difficulty">Difficulty (1-Easy to 5-Difficult)</label>
+                    <div class="difficulty-bar">
+                        <span class="bar" data-value="1"></span>
+                        <span class="bar" data-value="2"></span>
+                        <span class="bar" data-value="3"></span>
+                        <span class="bar" data-value="4"></span>
+                        <span class="bar" data-value="5"></span>
+                        <input type="hidden" id="difficulty" name="difficulty" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="tags">Select up to 3 Tags</label>
+                    <div class="tag-selection">
+                        <label><input type="checkbox" name="tags" value="Tough Grader"> Tough Grader</label>
+                        <label><input type="checkbox" name="tags" value="Get Ready To Read"> Get Ready To Read</label>
+                        <label><input type="checkbox" name="tags" value="Participation Matters"> Participation Matters</label>
+                        <label><input type="checkbox" name="tags" value="Extra Credit"> Extra Credit</label>
+                        <label><input type="checkbox" name="tags" value="Group Projects"> Group Projects</label>
+                        <label><input type="checkbox" name="tags" value="Amazing Lectures"> Amazing Lectures</label>
+                        <label><input type="checkbox" name="tags" value="Clear Grading Criteria"> Clear Grading Criteria</label>
+                        <label><input type="checkbox" name="tags" value="Gives Good Feedback"> Gives Good Feedback</label>
+                        <label><input type="checkbox" name="tags" value="Inspirational"> Inspirational</label>
+                        <label><input type="checkbox" name="tags" value="Lots Of Homework"> Lots Of Homework</label>
+                        <label><input type="checkbox" name="tags" value="Hilarious"> Hilarious</label>
+                        <label><input type="checkbox" name="tags" value="Beware Of Pop Quizzes"> Beware Of Pop Quizzes</label>
+                        <label><input type="checkbox" name="tags" value="So Many Papers"> So Many Papers</label>
+                        <label><input type="checkbox" name="tags" value="Caring"> Caring</label>
+                        <label><input type="checkbox" name="tags" value="Respected"> Respected</label>
+                        <label><input type="checkbox" name="tags" value="Lecture Heavy"> Lecture Heavy</label>
+                        <label><input type="checkbox" name="tags" value="Test Heavy"> Test Heavy</label>
+                        <label><input type="checkbox" name="tags" value="Graded By Few Things"> Graded By Few Things</label>
+                        <label><input type="checkbox" name="tags" value="Accessible Outside Class"> Accessible Outside Class</label>
+                        <label><input type="checkbox" name="tags" value="Online Savvy"> Online Savvy</label>
+                    </div>
+                </div>
+                <div>
+                    <label for="review">Review</label>
+                    <textarea id="review" required></textarea>
+                </div>
+                <button type="submit">Submit Review</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
